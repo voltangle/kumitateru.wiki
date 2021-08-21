@@ -36,3 +36,5 @@ Now, let's talk about the `PluginConfig` struct
 # PluginConfig
 
 `PluginConfig` is a struct, which any plugin should return on activation. Documentation on each field can be seen [here](https://docs.rs/kumitateru_pdk/0.5.0/kumitateru_pdk/struct.PluginConfig.html).
+
+More documentation will be available later
