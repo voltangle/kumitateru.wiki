@@ -24,4 +24,39 @@ This is the list of available commands in Kumitateru:
 To each of them you can add a `--help` argument, which will display a help message for each of them.
 
 So we understood all commands available in Kumitateru, let's jump into understanding config!
+
 # Understanding config
+
+Config is a `package.toml` file sitting in a root directory of the project. A sample one looks like this:
+
+```toml
+[package]
+name_res = "@Strings.AppName"
+icon_resource = "@Drawables.LauncherIcon"
+main_class = "MyApp"
+app_type = "watch-app"
+package_type = "app"
+min_sdk = "1.2.0"
+target_sdk = "4.0.4"
+
+[package_meta]
+name = "AppName"
+version = "1.0.0"
+id = "uuid"
+devices = [
+    "fenix6xpro"
+]
+permissions = [
+    "Communications"
+]
+languages = [
+    "eng"
+]
+[build]
+signing_key = "id_rsa_garmin.der"
+type_check_level = 0
+compiler_args = ""
+
+[dependencies]
+```
+
