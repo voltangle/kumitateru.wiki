@@ -33,8 +33,22 @@ As an entry point to the plugin, which activates the thing.
 
 Now, let's talk about the `PluginConfig` struct
 
-# PluginConfig
+## PluginConfig
 
 `PluginConfig` is a struct, which any plugin should return on activation. Documentation on each field can be seen [here](https://docs.rs/kumitateru_pdk/0.5.0/kumitateru_pdk/struct.PluginConfig.html).
+
+# Bundling a **Kumitateru Plugin Bundle**
+
+A plugin bundle is basically a `.zip` file, which content structure is:
+```
+plugin.kpb
+├── darwin.dylib
+├── win.dll
+├── linux.so
+└── manifest.toml
+```
+
+`darwin.dylib` is a macOS distribution of a plugin, `linux.so` is a Linux distribution, and `win.dll` is a Windows one.
+The `manifest.toml` is a manifest, that describes a plugin. Contains name, version, and author.
 
 More documentation will be available later
