@@ -31,11 +31,7 @@ pub extern "C" fn activate() -> kumitateru_pdk::PluginConfig {
 
 As an entry point to the plugin, which activates the thing.
 
-Now, let's talk about the `PluginConfig` struct
-
-## PluginConfig
-
-`PluginConfig` is a struct, which any plugin should return on activation. Documentation on each field can be seen [here](https://docs.rs/kumitateru_pdk/0.5.0/kumitateru_pdk/struct.PluginConfig.html).
+Documentation on structs can be found here: https://docs.rs/kumitateru_pdk
 
 # Bundling a **Kumitateru Plugin Bundle**
 
@@ -49,6 +45,7 @@ plugin.kpb
 ```
 
 `darwin.dylib` is a macOS distribution of a plugin, `linux.so` is a Linux distribution, and `win.dll` is a Windows one.
-The `manifest.toml` is a manifest, that describes a plugin. Contains name, version, and author.
 
-More documentation will be available later
+The `manifest.toml` is a manifest, that describes a plugin. Contains name, version, and author
+
+You can build a bundle by manually crafting a `.zip` archive and changing it's extension to `.kpb`, or by using `cargo createkpb` subcommand (installed using cargo install cargo-createkpb), which is preferred.
